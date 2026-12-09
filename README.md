@@ -184,6 +184,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.fountain.com)
 - [Documentation](https://developer.fountain.com/reference)
+- [Getting started](https://developer.fountain.com/reference/get_api-servicetodo-taskflows-count)
 - [Support](https://support.fountain.com/en/)
 - [Blog](https://www.fountain.com/blog)
 - [Security](https://www.fountain.com/security)
