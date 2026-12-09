@@ -100,7 +100,36 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Fountain Com Agentic Access](https://apis.io/agentic-access/fountain-com/fountain-com-agentic-access/)
+- [Fountain Agentic Access](https://apis.io/agentic-access/fountain-com/fountain-com-agentic-access/)
+
+#### JSON Schema (18)
+
+The data models the API reads and writes.
+
+- [Applicant](https://apis.io/schemas/fountain-com/fountain-com-applicant/)
+- [ApplicantCreate](https://apis.io/schemas/fountain-com/fountain-com-applicant-create/)
+- [ApplicantList](https://apis.io/schemas/fountain-com/fountain-com-applicant-list/)
+- [ApplicantUpdate](https://apis.io/schemas/fountain-com/fountain-com-applicant-update/)
+- [DocumentList](https://apis.io/schemas/fountain-com/fountain-com-document-list/)
+- [LabelList](https://apis.io/schemas/fountain-com/fountain-com-label-list/)
+- [Opening](https://apis.io/schemas/fountain-com/fountain-com-opening/)
+- [OpeningList](https://apis.io/schemas/fountain-com/fountain-com-opening-list/)
+- [Position](https://apis.io/schemas/fountain-com/fountain-com-position/)
+- [PositionList](https://apis.io/schemas/fountain-com/fountain-com-position-list/)
+- [Slot](https://apis.io/schemas/fountain-com/fountain-com-slot/)
+- [SlotList](https://apis.io/schemas/fountain-com/fountain-com-slot-list/)
+- [Stage](https://apis.io/schemas/fountain-com/fountain-com-stage/)
+- [StageList](https://apis.io/schemas/fountain-com/fountain-com-stage-list/)
+- [WebhookSetting](https://apis.io/schemas/fountain-com/fountain-com-webhook-setting/)
+- [WebhookSettingList](https://apis.io/schemas/fountain-com/fountain-com-webhook-setting-list/)
+- [Worker](https://apis.io/schemas/fountain-com/fountain-com-worker/)
+- [WorkerList](https://apis.io/schemas/fountain-com/fountain-com-worker-list/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Fountain Com Context](https://apis.io/jsonld/fountain-com/fountain-com-context/)
 
 #### Collections (10)
 
@@ -117,31 +146,37 @@ Postman and Open Collection request collections.
 - [Fountain Developer API (Hire API v2) Applicants Webhooks API](https://apis.io/collections/fountain-com/open-fountain-com-webhooks-api/)
 - [Fountain Developer API (Hire API v2) Applicants Workers API](https://apis.io/collections/fountain-com/open-fountain-com-workers-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Fountain API Rules](https://apis.io/rules/fountain-com/fountain-com-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Fountain Com Authentication](https://apis.io/security/fountain-com/fountain-com-authentication/)
-- [Fountain Com Domain Security](https://apis.io/security/fountain-com/fountain-com-domain-security/)
-- [Fountain Com Vulnerability Disclosure](https://apis.io/security/fountain-com/fountain-com-vulnerability-disclosure/)
+- [Fountain Authentication](https://apis.io/security/fountain-com/fountain-com-authentication/)
+- [Fountain Domain Security](https://apis.io/security/fountain-com/fountain-com-domain-security/)
+- [Fountain Vulnerability Disclosure](https://apis.io/security/fountain-com/fountain-com-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Fountain Com Plans Pricing](https://apis.io/plans/fountain-com/fountain-com-plans-pricing/)
+- [Fountain Plans Pricing](https://apis.io/plans/fountain-com/fountain-com-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Fountain Com Rate Limits](https://apis.io/rate-limits/fountain-com/fountain-com-rate-limits/)
+- [Fountain Rate Limits](https://apis.io/rate-limits/fountain-com/fountain-com-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Fountain Com Finops](https://apis.io/finops/fountain-com/fountain-com-finops/)
+- [Fountain Finops](https://apis.io/finops/fountain-com/fountain-com-finops/)
 
 ## Where to find this API
 
@@ -149,22 +184,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.fountain.com)
 - [Documentation](https://developer.fountain.com/reference)
+- [Support](https://support.fountain.com/en/)
 - [Blog](https://www.fountain.com/blog)
+- [Security](https://www.fountain.com/security)
+- [Trust centre](https://trust.fountain.com/)
+- [Terms of service](https://community.fountain.com/legal/terms)
+- [Privacy policy](https://www.fountain.com/privacy)
+- [Status](https://status.fountain.com/)
 
 ## API Evangelist rating
 
-**Kin Score 31.6** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 31.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
 | Contract quality | 49.7 |
-| Contract governance | 0.0 |
-| Operational transparency | 22.4 |
-| Developer ergonomics | 26.2 |
-| Access clarity | 7.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 20.2 |
+| Access clarity | 6.4 |
 
-**Agent readiness 35.4** — agent-ready
+**Agent readiness 38.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -174,10 +215,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -189,6 +230,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | three_quarters (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 17.6** — Employment & Payroll
 
